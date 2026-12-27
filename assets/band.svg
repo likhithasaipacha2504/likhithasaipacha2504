@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="64" viewBox="0 0 1200 64" role="img" aria-label="8× hackathon winner · CGPA 9.04 · Microsoft Learn Student Ambassador · Google Campus Ambassador · Smart India Hackathon finalist"><title>8× hackathon winner · CGPA 9.04 · Microsoft Learn Student Ambassador · Google Campus Ambassador · Smart India Hackathon finalist</title><style>
+.s{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif}
+.m{font-family:ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace}
+.box{fill:none;stroke-width:3;stroke-dasharray:100;animation:dr 6s ease-in-out infinite}
+@keyframes dr{0%{stroke-dashoffset:100}22%,100%{stroke-dashoffset:0}}
+.tag{animation:tg 6s linear infinite}
+@keyframes tg{0%,20%{opacity:0}26%,100%{opacity:1}}
+.pl{animation:pl 1.6s ease-in-out infinite}
+@keyframes pl{50%{opacity:.2}}
+.bn{animation:bn 1.2s cubic-bezier(.5,0,.5,1) infinite alternate}
+@keyframes bn{from{transform:translateY(-10px)}}
+.bk{animation:bk 1s steps(1) infinite}
+@keyframes bk{50%{opacity:0}}
+.sp{animation:sp 4s linear infinite}
+@keyframes sp{from{transform:rotate(-360deg)}}
+.gr{animation:gr 3.2s cubic-bezier(.2,.8,.2,1) infinite}
+@keyframes gr{0%{transform:scaleY(0)}35%,100%{transform:scaleY(1)}}
+.ln{stroke-dasharray:100;animation:dr 4s ease-in-out infinite}
+@media (prefers-reduced-motion: reduce){*{animation:none!important}}
+</style><rect width="1200" height="64" rx="32" fill="#ffd23f"/><clipPath id="c"><rect width="1200" height="64" rx="32"/></clipPath><g clip-path="url(#c)"><g><text x="0" y="41" class="s" font-size="20" font-weight="800" fill="#190f33" textLength="1480">8× hackathon winner  ✦  CGPA 9.04  ✦  Microsoft Learn Student Ambassador  ✦  Google Campus Ambassador  ✦  Smart India Hackathon finalist  ✦  </text><text x="1500" y="41" class="s" font-size="20" font-weight="800" fill="#190f33" textLength="1480">8× hackathon winner  ✦  CGPA 9.04  ✦  Microsoft Learn Student Ambassador  ✦  Google Campus Ambassador  ✦  Smart India Hackathon finalist  ✦  </text><animateTransform attributeName="transform" type="translate" from="0 0" to="-1500 0" dur="22s" repeatCount="indefinite"/></g></g></svg>

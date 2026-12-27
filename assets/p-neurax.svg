@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="300" viewBox="0 0 600 300" role="img" aria-label="Neurax: Live traffic and road-safety radar: incidents on a 3D globe and Google Maps, with AI city traffic reports."><title>Neurax: Live traffic and road-safety radar: incidents on a 3D globe and Google Maps, with AI city traffic reports.</title><style>
+.s{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif}
+.m{font-family:ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace}
+.box{fill:none;stroke-width:3;stroke-dasharray:100;animation:dr 6s ease-in-out infinite}
+@keyframes dr{0%{stroke-dashoffset:100}22%,100%{stroke-dashoffset:0}}
+.tag{animation:tg 6s linear infinite}
+@keyframes tg{0%,20%{opacity:0}26%,100%{opacity:1}}
+.pl{animation:pl 1.6s ease-in-out infinite}
+@keyframes pl{50%{opacity:.2}}
+.bn{animation:bn 1.2s cubic-bezier(.5,0,.5,1) infinite alternate}
+@keyframes bn{from{transform:translateY(-10px)}}
+.bk{animation:bk 1s steps(1) infinite}
+@keyframes bk{50%{opacity:0}}
+.sp{animation:sp 4s linear infinite}
+@keyframes sp{from{transform:rotate(-360deg)}}
+.gr{animation:gr 3.2s cubic-bezier(.2,.8,.2,1) infinite}
+@keyframes gr{0%{transform:scaleY(0)}35%,100%{transform:scaleY(1)}}
+.ln{stroke-dasharray:100;animation:dr 4s ease-in-out infinite}
+@media (prefers-reduced-motion: reduce){*{animation:none!important}}
+</style><rect x="6" y="6" width="588" height="288" rx="24" fill="#190f33"/><rect class="box" style="animation-delay:0.0s" pathLength="100" x="28" y="46" width="544" height="226" rx="6" stroke="#00d1b2"/><g class="tag" style="animation-delay:0.0s"><rect x="28" y="24" width="96" height="22" rx="4" fill="#00d1b2"/><text x="36" y="39" class="m" font-size="12" font-weight="700" fill="#190f33" >neurax 0.96</text></g><text x="46" y="100" class="s" font-size="34" font-weight="900" fill="#ffffff" >Neurax</text><text x="46" y="132" class="s" font-size="14.5" font-weight="400" fill="#ece7ff" >Live traffic and road-safety radar:</text><text x="46" y="154" class="s" font-size="14.5" font-weight="400" fill="#ece7ff" >incidents on a 3D globe and Google</text><text x="46" y="176" class="s" font-size="14.5" font-weight="400" fill="#ece7ff" >Maps, with AI city traffic reports.</text><rect x="46" y="232" width="74" height="24" rx="12" fill="none" stroke="#ece7ff" stroke-opacity=".45"/><text x="55" y="248" class="m" font-size="11.5" font-weight="400" fill="#ece7ff" >Three.js</text><rect x="128" y="232" width="95" height="24" rx="12" fill="none" stroke="#ece7ff" stroke-opacity=".45"/><text x="137" y="248" class="m" font-size="11.5" font-weight="400" fill="#ece7ff" >Google Maps</text><rect x="231" y="232" width="67" height="24" rx="12" fill="none" stroke="#ece7ff" stroke-opacity=".45"/><text x="240" y="248" class="m" font-size="11.5" font-weight="400" fill="#ece7ff" >Express</text><circle cx="470" cy="138" r="26" fill="none" stroke="#00d1b2" stroke-opacity=".5"/><circle cx="470" cy="138" r="52" fill="none" stroke="#00d1b2" stroke-opacity=".5"/><circle cx="470" cy="138" r="78" fill="none" stroke="#00d1b2" stroke-opacity=".5"/><path d="M392 138H548M470 60V216" stroke="#00d1b2" stroke-opacity=".3"/><g class="sp" style="transform-origin:470px 138px"><path d="M470 138L548 138A78 78 0 0 0 525.2 82.8Z" fill="#00d1b2" opacity=".45"/><path d="M470 138H548" stroke="#00d1b2" stroke-width="2.5"/></g><circle class="pl" style="animation-delay:0.0s" cx="500" cy="104" r="6" fill="#ff2e88"/><circle class="pl" style="animation-delay:0.5s" cx="426" cy="156" r="6" fill="#ffd23f"/><circle class="pl" style="animation-delay:1.0s" cx="482" cy="188" r="6" fill="#ff2e88"/></svg>
